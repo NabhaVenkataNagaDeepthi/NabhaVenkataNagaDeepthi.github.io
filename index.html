@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nabha Venkata Naga Deepthi | Portfolio</title>
+  <meta name="description" content="Portfolio of Nabha Venkata Naga Deepthi" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="logo">NVND</a>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+        <button class="theme-toggle" aria-label="Toggle dark mode">◐</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero container">
+      <p class="eyebrow">Hi, I'm</p>
+      <h1>Nabha Venkata Naga Deepthi</h1>
+      <!-- TODO: replace with your role -->
+      <h2 class="tagline">Your Role / Title Goes Here</h2>
+      <p class="intro">
+        <!-- TODO: one or two sentences about what you do -->
+        A short sentence about what you do, what you care about, and the kind of work you enjoy.
+      </p>
+      <div class="cta">
+        <a href="#projects" class="btn btn-primary">View my work</a>
+        <a href="#contact" class="btn btn-outline">Get in touch</a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section container">
+      <h3 class="section-title">About</h3>
+      <div class="about-grid">
+        <div>
+          <p>
+            <!-- TODO: your story -->
+            Write a few sentences about your background: where you started, what you work on now,
+            and what you're interested in learning next.
+          </p>
+          <p>
+            Outside of work, mention a hobby or two. It helps people get to know you.
+          </p>
+        </div>
+        <!-- TODO: replace with <img src="assets/profile.jpg" alt="Photo of Nabha"> -->
+        <div class="avatar" aria-hidden="true">N</div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section container">
+      <h3 class="section-title">Skills</h3>
+      <!-- TODO: edit your skills -->
+      <ul class="chips">
+        <li>Skill 1</li>
+        <li>Skill 2</li>
+        <li>Skill 3</li>
+        <li>Skill 4</li>
+        <li>Skill 5</li>
+        <li>Skill 6</li>
+      </ul>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section container">
+      <h3 class="section-title">Projects</h3>
+      <div class="cards">
+        <!-- TODO: copy/paste an <article> per project -->
+        <article class="card">
+          <h4>Project One</h4>
+          <p>What the project does, the problem it solves, and your role in it.</p>
+          <ul class="tags"><li>Tech</li><li>Stack</li></ul>
+          <div class="card-links">
+            <a href="https://github.com/NabhaVenkataNagaDeepthi" target="_blank" rel="noopener">Code →</a>
+          </div>
+        </article>
+        <article class="card">
+          <h4>Project Two</h4>
+          <p>What the project does, the problem it solves, and your role in it.</p>
+          <ul class="tags"><li>Tech</li><li>Stack</li></ul>
+          <div class="card-links">
+            <a href="https://github.com/NabhaVenkataNagaDeepthi" target="_blank" rel="noopener">Code →</a>
+          </div>
+        </article>
+        <article class="card">
+          <h4>Project Three</h4>
+          <p>What the project does, the problem it solves, and your role in it.</p>
+          <ul class="tags"><li>Tech</li><li>Stack</li></ul>
+          <div class="card-links">
+            <a href="https://github.com/NabhaVenkataNagaDeepthi" target="_blank" rel="noopener">Code →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section container">
+      <h3 class="section-title">Experience</h3>
+      <ol class="timeline">
+        <!-- TODO: add your roles, most recent first -->
+        <li>
+          <span class="when">20XX – Present</span>
+          <h4>Job Title · Company</h4>
+          <p>One or two lines on what you did and the impact it had.</p>
+        </li>
+        <li>
+          <span class="when">20XX – 20XX</span>
+          <h4>Job Title · Company</h4>
+          <p>One or two lines on what you did and the impact it had.</p>
+        </li>
+        <li>
+          <span class="when">20XX – 20XX</span>
+          <h4>Degree · University</h4>
+          <p>Relevant coursework, honors, or activities.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container contact">
+      <h3 class="section-title">Contact</h3>
+      <p>I'm always happy to connect. Reach out through any of these:</p>
+      <div class="contact-links">
+        <!-- TODO: add your email and LinkedIn URL -->
+        <a href="mailto:you@example.com" class="btn btn-primary">Email me</a>
+        <a href="https://github.com/NabhaVenkataNagaDeepthi" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+        <a href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Nabha Venkata Naga Deepthi</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
