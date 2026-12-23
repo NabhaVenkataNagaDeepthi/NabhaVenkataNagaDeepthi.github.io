@@ -99,6 +99,10 @@ a:hover { text-decoration: underline; }
   background: var(--bg-alt); border: 1px solid var(--border); font-weight: 500;
 }
 
+.skill-group + .skill-group { margin-top: 24px; }
+.skill-group h4 { font-size: 0.95rem; color: var(--muted); font-weight: 600; margin-bottom: 10px; }
+.note { margin-top: 32px; color: var(--muted); font-size: 0.9rem; }
+
 /* Projects */
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; }
 .card {
